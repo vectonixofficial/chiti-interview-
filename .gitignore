@@ -1,0 +1,26 @@
+# Dependency Directories
+node_modules/
+backend/node_modules/
+
+# Environment Configurations
+.env
+backend/.env
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# System / IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Backend uploads, logs & builds
+backend/uploads/
+backend/coverage/
+backend/dist/
+*.log
+
+# Batch Scripts
+push_to_github.bat

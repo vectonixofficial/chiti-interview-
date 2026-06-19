@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Chiti Interview — Master Your Interviews. Land Your Dream Job.</title>
+  <meta name="description" content="Practice, prepare, and succeed with AI-powered interview preparation. Mock interviews, coding challenges, resume analysis, and performance tracking." />
+  <meta name="keywords" content="interview preparation, mock interviews, coding challenges, resume analyzer, AI interviews, career platform" />
+  <meta name="author" content="My Chiti Interview" />
+  <meta property="og:title" content="My Chiti Interview — AI-Powered Interview Preparation Platform" />
+  <meta property="og:description" content="Practice, prepare, and succeed with AI-powered interview preparation." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#2563EB" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232563EB'/><text x='50' y='68' font-size='55' font-weight='bold' text-anchor='middle' fill='white'>C</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="My Chiti Interview Home">
+        <div class="nav-logo-icon">C</div>
+        <span>my chiti interview</span>
+      </a>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#mock-interview" class="nav-link">Mock Interview</a>
+        <a href="#question-bank" class="nav-link">Questions</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-ghost nav-login-btn">Log In</a>
+        <a href="#" class="btn btn-primary btn-sm nav-signup-btn">Get Started</a>
+        <div class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" role="button" tabindex="0">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#features" class="nav-link">Features</a>
+    <a href="#categories" class="nav-link">Categories</a>
+    <a href="#mock-interview" class="nav-link">Mock Interview</a>
+    <a href="#question-bank" class="nav-link">Questions</a>
+    <a href="#resume-analyzer" class="nav-link">Resume</a>
+    <a href="#dashboard" class="nav-link">Dashboard</a>
+    <a href="#pricing" class="nav-link">Pricing</a>
+    <a href="#faq" class="nav-link">FAQ</a>
+    <div style="padding-top:1rem; display:flex; flex-direction:column; gap:0.75rem;">
+      <a href="#" class="btn btn-secondary" style="text-align:center;">Log In</a>
+      <a href="#" class="btn btn-primary" style="text-align:center;">Get Started</a>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       1. HERO SECTION
+       ═══════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          AI-Powered Interview Platform
+        </div>
+        <h1 class="hero-title">
+          Master Your Interviews.<br />
+          <span class="highlight">Land Your Dream Job.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Practice, prepare, and succeed with AI-powered interview preparation. Get real-time feedback, personalized coaching, and land offers at top companies.
+        </p>
+        <div class="hero-cta">
+          <a href="#mock-interview" class="btn btn-primary btn-lg" id="hero-start-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Start Preparation
+          </a>
+          <a href="#mock-interview" class="btn btn-secondary btn-lg" id="hero-mock-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            Take Mock Interview
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-value" data-count="50000">50,000+</div>
+            <div class="hero-stat-label">Questions Practiced</div>
+          </div>
+          <div>
+            <div class="hero-stat-value" data-count="12000">12,000+</div>
+            <div class="hero-stat-label">Users Placed</div>
+          </div>
+          <div>
+            <div class="hero-stat-value">95%</div>
+            <div class="hero-stat-label">Success Rate</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-illustration">
+          <!-- Floating Cards -->
+          <div class="floating-card floating-card-1">
+            <div class="floating-icon green">✓</div>
+            <div class="floating-text">
+              <strong>Interview Passed</strong>
+              <span>Score: 92/100</span>
+            </div>
+          </div>
+          <div class="floating-card floating-card-2">
+            <div class="floating-icon blue">🎯</div>
+            <div class="floating-text">
+              <strong>Accuracy</strong>
+              <span>87% correct</span>
+            </div>
+          </div>
+          <div class="floating-card floating-card-3">
+            <div class="floating-icon orange">⚡</div>
+            <div class="floating-text">
+              <strong>Streak</strong>
+              <span>12 days</span>
+            </div>
+          </div>
+
+          <!-- Main Mock Interview Card -->
+          <div class="hero-illustration-main">
+            <div class="hero-mock-interview">
+              <div class="hero-mock-header">
+                <div class="hero-mock-avatar">AI</div>
+                <div class="hero-mock-info">
+                  <h4>AI Interview Coach</h4>
+                  <p>Full Stack Development</p>
+                </div>
+              </div>
+              <div class="hero-mock-question">
+                "Explain the difference between REST and GraphQL APIs. When would you choose one over the other?"
+              </div>
+              <div class="hero-mock-progress">
+                <div class="hero-mock-progress-bar">
+                  <div class="hero-mock-progress-fill"></div>
+                </div>
+                <span>Q 7/10</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       2. FEATURES SECTION
+       ═══════════════════════════════════ -->
+  <section class="features section-padding" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">✦ Platform Features</span>
+        <h2 class="section-title">Everything You Need to<br />Ace Your Interviews</h2>
+        <p class="section-subtitle">Our comprehensive platform covers every aspect of interview preparation, from AI-powered mock interviews to detailed performance analytics.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="card reveal reveal-delay-1" id="feature-ai-mock">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+          </div>
+          <h3 class="card-title">AI Mock Interviews</h3>
+          <p class="card-desc">Practice with our AI interviewer that adapts to your skill level and provides real-time feedback on your responses.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="card reveal reveal-delay-2" id="feature-technical">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="card-title">Technical Interview Questions</h3>
+          <p class="card-desc">Access thousands of curated technical questions from top tech companies, organized by topic and difficulty.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="card reveal reveal-delay-3" id="feature-hr">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4-4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3 class="card-title">HR Interview Preparation</h3>
+          <p class="card-desc">Master behavioral questions, salary negotiation, and soft skills with structured HR interview frameworks.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="card reveal reveal-delay-1" id="feature-coding">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 9l3 3-3 3"/><path d="M14 15h3"/></svg>
+          </div>
+          <h3 class="card-title">Coding Challenges</h3>
+          <p class="card-desc">Solve real interview coding problems with our built-in IDE, test cases, and step-by-step solution walkthroughs.</p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="card reveal reveal-delay-2" id="feature-resume">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <h3 class="card-title">Resume Analysis</h3>
+          <p class="card-desc">Get your resume scored by our ATS analyzer. Receive actionable suggestions to improve keyword match and formatting.</p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="card reveal reveal-delay-3" id="feature-tracking">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h3 class="card-title">Performance Tracking</h3>
+          <p class="card-desc">Track your interview scores, monitor improvement trends, and identify areas needing focused practice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       3. INTERVIEW CATEGORIES SECTION
+       ═══════════════════════════════════ -->
+  <section class="section-padding" id="categories">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">🎯 Interview Categories</span>
+        <h2 class="section-title">Prepare for Any Role</h2>
+        <p class="section-subtitle">Choose from our curated interview tracks covering the most in-demand tech roles and specializations.</p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="category-card reveal reveal-delay-1" id="cat-software">
+          <div class="category-icon">💻</div>
+          <div class="category-name">Software Development</div>
+          <div class="category-count">2,400+ Questions</div>
+        </div>
+        <div class="category-card reveal reveal-delay-2" id="cat-fullstack">
+          <div class="category-icon">🌐</div>
+          <div class="category-name">Full Stack Development</div>
+          <div class="category-count">1,800+ Questions</div>
+        </div>
+        <div class="category-card reveal reveal-delay-3" id="cat-mern">
+          <div class="category-icon">⚛️</div>
+          <div class="category-name">MERN Stack</div>
+          <div class="category-count">1,200+ Questions</div>
+        </div>
+        <div class="category-card reveal reveal-delay-4" id="cat-ai-ml">
+          <div class="category-icon">🤖</div>
+          <div class="category-name">AI &amp; Machine Learning</div>
+          <div class="category-count">1,600+ Questions</div>
+        </div>
+        <div class="category-card reveal reveal-delay-1" id="cat-data-science">
+          <div class="category-icon">📊</div>
+          <div class="category-name">Data Science</div>
+          <div class="category-count">1,400+ Questions</div>
+        </div>
+        <div class="category-card reveal reveal-delay-2" id="cat-uiux">
+          <div class="category-icon">🎨</div>
+          <div class="category-name">UI/UX Design</div>
+          <div class="category-count">900+ Questions</div>
+        </div>
+        <div class="category-card reveal reveal-delay-3" id="cat-cloud">
+          <div class="category-icon">☁️</div>
+          <div class="category-name">Cloud Computing</div>
+          <div class="category-count">1,100+ Questions</div>
+        </div>
+        <div class="category-card reveal reveal-delay-4" id="cat-security">
+          <div class="category-icon">🔐</div>
+          <div class="category-name">Cyber Security</div>
+          <div class="category-count">800+ Questions</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       4. MOCK INTERVIEW MODULE
+       ═══════════════════════════════════ -->
+  <section class="mock-interview section-padding" id="mock-interview">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">🎙️ Mock Interviews</span>
+        <h2 class="section-title">Practice Like the Real Thing</h2>
+        <p class="section-subtitle">Experience realistic interview simulations with AI-generated questions, voice support, and instant performance feedback.</p>
+      </div>
+
+      <div class="mock-container">
+        <!-- Configuration Panel -->
+        <div class="mock-config reveal">
+          <h3 class="mock-config-title">Configure Your Interview</h3>
+
+          <div class="difficulty-options" id="difficultyOptions">
+            <div class="difficulty-option" data-level="beginner">
+              <div class="difficulty-radio"></div>
+              <div class="difficulty-label">
+                <strong>Beginner</strong>
+                <span>Fundamental concepts &amp; basics</span>
+              </div>
+            </div>
+            <div class="difficulty-option active" data-level="intermediate">
+              <div class="difficulty-radio"></div>
+              <div class="difficulty-label">
+                <strong>Intermediate</strong>
+                <span>Application &amp; problem-solving</span>
+              </div>
+            </div>
+            <div class="difficulty-option" data-level="advanced">
+              <div class="difficulty-radio"></div>
+              <div class="difficulty-label">
+                <strong>Advanced</strong>
+                <span>System design &amp; architecture</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mock-features">
+            <div class="mock-feature">
+              <div class="mock-feature-icon">✓</div>
+              AI-generated questions
+            </div>
+            <div class="mock-feature">
+              <div class="mock-feature-icon">✓</div>
+              Voice and text support
+            </div>
+            <div class="mock-feature">
+              <div class="mock-feature-icon">✓</div>
+              Real-time feedback
+            </div>
+            <div class="mock-feature">
+              <div class="mock-feature-icon">✓</div>
+              Detailed scoring &amp; analysis
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-lg" id="startMockBtn" style="width:100%;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Start Mock Interview
+          </button>
+        </div>
+
+        <!-- Live Preview -->
+        <div class="mock-preview reveal reveal-delay-2">
+          <div class="mock-preview-header">
+            <div class="mock-preview-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="mock-preview-title">Live Interview Session</div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span style="width:8px;height:8px;border-radius:50%;background:#10B981;"></span>
+              <span style="font-size:0.8125rem;color:var(--success);font-weight:600;">Recording</span>
+            </div>
+          </div>
+          <div class="mock-preview-body">
+            <div class="mock-chat" id="mockChat">
+              <div class="mock-message ai">
+                <div class="mock-message-avatar">AI</div>
+                <div class="mock-message-bubble">
+                  Welcome! I'm your AI interviewer today. Let's begin with a warm-up question. Can you tell me about yourself and your experience with web development?
+                </div>
+              </div>
+              <div class="mock-message user">
+                <div class="mock-message-avatar">👤</div>
+                <div class="mock-message-bubble">
+                  I'm a full-stack developer with 3 years of experience in React, Node.js, and cloud technologies…
+                </div>
+              </div>
+              <div class="mock-message ai">
+                <div class="mock-message-avatar">AI</div>
+                <div class="mock-message-bubble">
+                  Great background! Now let's dive deeper. Can you explain the concept of closures in JavaScript and provide a practical use case?
+                </div>
+              </div>
+              <div class="mock-message ai">
+                <div class="mock-message-avatar">AI</div>
+                <div class="mock-typing">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mock-input-bar">
+              <button class="mock-input-btn mic" aria-label="Voice input">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 00-3 3v7a3 3 0 006 0V5a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+              </button>
+              <input type="text" placeholder="Type your answer here…" aria-label="Type your answer" />
+              <button class="mock-input-btn send" aria-label="Send answer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       5. QUESTION BANK SECTION
+       ═══════════════════════════════════ -->
+  <section class="section-padding" id="question-bank">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">📚 Question Bank</span>
+        <h2 class="section-title">Thousands of Interview Questions</h2>
+        <p class="section-subtitle">Search, filter, and bookmark questions from top companies. Organized by role, technology, and difficulty level.</p>
+      </div>
+
+      <div class="question-bank-controls reveal">
+        <div class="search-box" id="questionSearch">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" placeholder="Search questions by keyword, topic, or company…" aria-label="Search questions" id="questionSearchInput" />
+        </div>
+        <button class="filter-btn" id="filterRole">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+          Role
+        </button>
+        <button class="filter-btn" id="filterTech">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+          Technology
+        </button>
+        <button class="filter-btn" id="filterDiff">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+          Difficulty
+        </button>
+      </div>
+
+      <div class="filter-tags reveal" id="filterTags">
+        <span class="filter-tag active">All</span>
+        <span class="filter-tag">JavaScript</span>
+        <span class="filter-tag">React</span>
+        <span class="filter-tag">Node.js</span>
+        <span class="filter-tag">Python</span>
+        <span class="filter-tag">System Design</span>
+        <span class="filter-tag">SQL</span>
+        <span class="filter-tag">Data Structures</span>
+        <span class="filter-tag">Behavioral</span>
+      </div>
+
+      <div class="questions-list reveal" id="questionsList">
+        <div class="question-item" id="q-1">
+          <div class="question-item-header">
+            <div class="question-item-title">What is the difference between == and === in JavaScript?</div>
+            <span class="question-bookmark" aria-label="Bookmark question" role="button" tabindex="0">☆</span>
+          </div>
+          <div class="question-meta">
+            <span class="question-tag tag-easy">Easy</span>
+            <span class="question-tag tag-company">Google</span>
+            <span class="question-tag tag-tech">JavaScript</span>
+          </div>
+        </div>
+        <div class="question-item" id="q-2">
+          <div class="question-item-header">
+            <div class="question-item-title">Explain the virtual DOM in React and how it improves performance.</div>
+            <span class="question-bookmark" aria-label="Bookmark question" role="button" tabindex="0">☆</span>
+          </div>
+          <div class="question-meta">
+            <span class="question-tag tag-medium">Medium</span>
+            <span class="question-tag tag-company">Meta</span>
+            <span class="question-tag tag-tech">React</span>
+          </div>
+        </div>
+        <div class="question-item" id="q-3">
+          <div class="question-item-header">
+            <div class="question-item-title">Design a URL shortening service like bit.ly. Discuss the architecture and trade-offs.</div>
+            <span class="question-bookmark" aria-label="Bookmark question" role="button" tabindex="0">☆</span>
+          </div>
+          <div class="question-meta">
+            <span class="question-tag tag-hard">Hard</span>
+            <span class="question-tag tag-company">Amazon</span>
+            <span class="question-tag tag-tech">System Design</span>
+          </div>
+        </div>
+        <div class="question-item" id="q-4">
+          <div class="question-item-header">
+            <div class="question-item-title">What are Python decorators? Give an example of a real-world use case.</div>
+            <span class="question-bookmark" aria-label="Bookmark question" role="button" tabindex="0">☆</span>
+          </div>
+          <div class="question-meta">
+            <span class="question-tag tag-medium">Medium</span>
+            <span class="question-tag tag-company">Microsoft</span>
+            <span class="question-tag tag-tech">Python</span>
+          </div>
+        </div>
+        <div class="question-item" id="q-5">
+          <div class="question-item-header">
+            <div class="question-item-title">Explain the CAP theorem and its implications for distributed systems.</div>
+            <span class="question-bookmark" aria-label="Bookmark question" role="button" tabindex="0">☆</span>
+          </div>
+          <div class="question-meta">
+            <span class="question-tag tag-hard">Hard</span>
+            <span class="question-tag tag-company">Netflix</span>
+            <span class="question-tag tag-tech">System Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       6. RESUME ANALYZER SECTION
+       ═══════════════════════════════════ -->
+  <section class="resume-analyzer section-padding" id="resume-analyzer">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">📄 Resume Analyzer</span>
+        <h2 class="section-title">Optimize Your Resume for ATS</h2>
+        <p class="section-subtitle">Upload your resume and get an instant ATS compatibility score, keyword analysis, and actionable improvement suggestions.</p>
+      </div>
+
+      <div class="resume-container">
+        <!-- Upload Area -->
+        <div class="resume-upload-area reveal" id="resumeUpload">
+          <div class="upload-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          </div>
+          <h3 class="upload-title">Upload Your Resume</h3>
+          <p class="upload-subtitle">Drag &amp; drop your file here or click to browse</p>
+          <p class="upload-formats">Supported formats: PDF, DOCX, TXT (Max 5MB)</p>
+          <input type="file" accept=".pdf,.docx,.doc,.txt" hidden id="resumeFileInput" />
+        </div>
+
+        <!-- Results -->
+        <div class="resume-results reveal reveal-delay-2">
+          <div class="ats-score-card">
+            <div class="ats-score-circle">
+              <svg viewBox="0 0 140 140">
+                <circle class="bg-circle" cx="70" cy="70" r="65" />
+                <circle class="score-circle" cx="70" cy="70" r="65" />
+              </svg>
+              <div class="ats-score-value">78</div>
+            </div>
+            <div class="ats-score-label">ATS Compatibility Score</div>
+          </div>
+
+          <div class="resume-suggestions">
+            <h4>Improvement Suggestions</h4>
+            <div class="suggestion-item">
+              <div class="suggestion-icon good">✓</div>
+              <p class="suggestion-text"><strong>Contact information</strong> is complete and properly formatted.</p>
+            </div>
+            <div class="suggestion-item">
+              <div class="suggestion-icon warn">!</div>
+              <p class="suggestion-text"><strong>Add more keywords</strong> — Include "REST API", "CI/CD", and "Agile" to match common job descriptions.</p>
+            </div>
+            <div class="suggestion-item">
+              <div class="suggestion-icon bad">✕</div>
+              <p class="suggestion-text"><strong>Missing metrics</strong> — Quantify achievements with numbers (e.g., "Improved load time by 40%").</p>
+            </div>
+            <div class="suggestion-item">
+              <div class="suggestion-icon warn">!</div>
+              <p class="suggestion-text"><strong>Skills section</strong> — Move technical skills higher and use a structured list format.</p>
+            </div>
+            <div class="suggestion-item">
+              <div class="suggestion-icon good">✓</div>
+              <p class="suggestion-text"><strong>Education section</strong> is well structured with relevant certifications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       7. PROGRESS DASHBOARD SECTION
+       ═══════════════════════════════════ -->
+  <section class="section-padding" id="dashboard">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">📈 Progress Dashboard</span>
+        <h2 class="section-title">Track Your Growth</h2>
+        <p class="section-subtitle">Monitor your interview scores, practice history, and skill improvements with beautiful analytics dashboards.</p>
+      </div>
+
+      <!-- Stat Cards -->
+      <div class="dashboard-grid reveal">
+        <div class="stat-card" id="stat-score">
+          <div class="stat-card-header">
+            <div class="stat-card-icon" style="background:var(--blue-50);color:var(--blue-600);">📊</div>
+            <span class="stat-card-change positive">↑ 12%</span>
+          </div>
+          <div class="stat-card-value">87.5</div>
+          <div class="stat-card-label">Interview Score</div>
+        </div>
+        <div class="stat-card" id="stat-sessions">
+          <div class="stat-card-header">
+            <div class="stat-card-icon" style="background:var(--success-bg);color:var(--success);">🎯</div>
+            <span class="stat-card-change positive">↑ 8%</span>
+          </div>
+          <div class="stat-card-value">142</div>
+          <div class="stat-card-label">Practice Sessions</div>
+        </div>
+        <div class="stat-card" id="stat-questions">
+          <div class="stat-card-header">
+            <div class="stat-card-icon" style="background:var(--warning-bg);color:var(--warning);">💡</div>
+            <span class="stat-card-change positive">↑ 24%</span>
+          </div>
+          <div class="stat-card-value">1,847</div>
+          <div class="stat-card-label">Questions Solved</div>
+        </div>
+        <div class="stat-card" id="stat-streak">
+          <div class="stat-card-header">
+            <div class="stat-card-icon" style="background:var(--error-bg);color:var(--error);">🔥</div>
+            <span class="stat-card-change positive">↑ 3</span>
+          </div>
+          <div class="stat-card-value">28</div>
+          <div class="stat-card-label">Day Streak</div>
+        </div>
+      </div>
+
+      <!-- Charts -->
+      <div class="charts-grid reveal">
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <h4 class="chart-card-title">Performance Analytics</h4>
+            <div style="display:flex;gap:var(--space-2);">
+              <button class="btn btn-sm btn-ghost" style="font-size:0.8125rem;">Week</button>
+              <button class="btn btn-sm" style="background:var(--blue-50);color:var(--blue-600);font-size:0.8125rem;border-radius:var(--radius-md);">Month</button>
+              <button class="btn btn-sm btn-ghost" style="font-size:0.8125rem;">Year</button>
+            </div>
+          </div>
+          <div class="chart-placeholder">
+            <div class="bar-chart" id="performanceChart">
+              <div class="bar-chart-item">
+                <div class="bar-chart-bar" style="height:45%;"></div>
+                <span class="bar-chart-label">Jan</span>
+              </div>
+              <div class="bar-chart-item">
+                <div class="bar-chart-bar" style="height:62%;"></div>
+                <span class="bar-chart-label">Feb</span>
+              </div>
+              <div class="bar-chart-item">
+                <div class="bar-chart-bar" style="height:55%;"></div>
+                <span class="bar-chart-label">Mar</span>
+              </div>
+              <div class="bar-chart-item">
+                <div class="bar-chart-bar" style="height:71%;"></div>
+                <span class="bar-chart-label">Apr</span>
+              </div>
+              <div class="bar-chart-item">
+                <div class="bar-chart-bar" style="height:68%;"></div>
+                <span class="bar-chart-label">May</span>
+              </div>
+              <div class="bar-chart-item">
+                <div class="bar-chart-bar" style="height:82%;"></div>
+                <span class="bar-chart-label">Jun</span>
+              </div>
+              <div class="bar-chart-item">
+                <div class="bar-chart-bar" style="height:78%;"></div>
+                <span class="bar-chart-label">Jul</span>
+              </div>
+              <div class="bar-chart-item">
+                <div class="bar-chart-bar" style="height:90%;"></div>
+                <span class="bar-chart-label">Aug</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-card-header">
+            <h4 class="chart-card-title">Skill Breakdown</h4>
+          </div>
+          <div class="donut-chart">
+            <svg viewBox="0 0 180 180">
+              <circle style="stroke:var(--bg-tertiary);" cx="90" cy="90" r="70" fill="none" stroke-width="24" />
+              <circle style="stroke:var(--blue-600);stroke-dasharray:440;stroke-dashoffset:176;stroke-linecap:round;" cx="90" cy="90" r="70" fill="none" stroke-width="24" />
+              <circle style="stroke:var(--blue-400);stroke-dasharray:440;stroke-dashoffset:308;stroke-linecap:round;transform:rotate(216deg);transform-origin:center;" cx="90" cy="90" r="70" fill="none" stroke-width="24" />
+              <circle style="stroke:var(--blue-200);stroke-dasharray:440;stroke-dashoffset:352;stroke-linecap:round;transform:rotate(324deg);transform-origin:center;" cx="90" cy="90" r="70" fill="none" stroke-width="24" />
+            </svg>
+            <div class="donut-center">
+              <div class="donut-center-value">87%</div>
+              <div class="donut-center-label">Overall</div>
+            </div>
+          </div>
+          <div class="donut-legend">
+            <div class="donut-legend-item">
+              <div class="donut-legend-dot" style="background:var(--blue-600);"></div>
+              Technical — 60%
+            </div>
+            <div class="donut-legend-item">
+              <div class="donut-legend-dot" style="background:var(--blue-400);"></div>
+              Behavioral — 25%
+            </div>
+            <div class="donut-legend-item">
+              <div class="donut-legend-dot" style="background:var(--blue-200);"></div>
+              System Design — 15%
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       8. SUCCESS STORIES SECTION
+       ═══════════════════════════════════ -->
+  <section class="success-stories section-padding" id="success-stories">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">🏆 Success Stories</span>
+        <h2 class="section-title">Real Results, Real People</h2>
+        <p class="section-subtitle">Thousands of candidates have landed their dream jobs using our platform. Here's what they have to say.</p>
+      </div>
+
+      <!-- Stats -->
+      <div class="stories-stats reveal">
+        <div class="story-stat">
+          <div class="story-stat-value">12,000+</div>
+          <div class="story-stat-label">Candidates Placed</div>
+        </div>
+        <div class="story-stat">
+          <div class="story-stat-value">500+</div>
+          <div class="story-stat-label">Partner Companies</div>
+        </div>
+        <div class="story-stat">
+          <div class="story-stat-value">95%</div>
+          <div class="story-stat-label">Success Rate</div>
+        </div>
+        <div class="story-stat">
+          <div class="story-stat-value">4.9/5</div>
+          <div class="story-stat-label">User Rating</div>
+        </div>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The AI mock interviews were incredibly realistic. After just 2 weeks of practice, I cracked my Google interview. This platform is a game-changer!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:linear-gradient(135deg,#3B82F6,#1D4ED8);">RP</div>
+            <div class="testimonial-info">
+              <h5>Rahul Patel</h5>
+              <p>Software Engineer at Google</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The resume analyzer helped me identify critical gaps in my CV. My ATS score went from 54 to 91. I landed three offers within a month!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:linear-gradient(135deg,#8B5CF6,#6D28D9);">SK</div>
+            <div class="testimonial-info">
+              <h5>Sneha Krishnan</h5>
+              <p>Data Scientist at Amazon</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-3">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The structured question bank and difficulty filters saved me weeks of preparation time. I especially loved the system design track. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:linear-gradient(135deg,#10B981,#059669);">AM</div>
+            <div class="testimonial-info">
+              <h5>Arjun Mehta</h5>
+              <p>Full Stack Developer at Microsoft</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       9. PRICING SECTION
+       ═══════════════════════════════════ -->
+  <section class="section-padding" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">💎 Pricing</span>
+        <h2 class="section-title">Choose Your Plan</h2>
+        <p class="section-subtitle">Start free, upgrade when you're ready. No hidden fees, cancel anytime.</p>
+      </div>
+
+      <div class="pricing-toggle reveal" id="pricingToggle">
+        <span class="active" id="monthlyLabel">Monthly</span>
+        <div class="toggle-switch" id="toggleSwitch" role="switch" aria-label="Toggle annual pricing" tabindex="0"></div>
+        <span id="annualLabel">Annual <span style="color:var(--success);font-weight:600;font-size:0.8125rem;">Save 20%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Free Plan -->
+        <div class="pricing-card reveal reveal-delay-1" id="plan-free">
+          <div class="pricing-plan-name">Free</div>
+          <div class="pricing-plan-desc">Perfect to get started and explore the platform.</div>
+          <div class="pricing-price">
+            <span class="currency">₹</span><span class="amount pricing-amount" data-monthly="0" data-annual="0">0</span><span class="period">/month</span>
+          </div>
+          <div class="pricing-features">
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              5 Mock Interviews / Month
+            </div>
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              100 Question Bank Access
+            </div>
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Basic Performance Report
+            </div>
+            <div class="pricing-feature" style="opacity:0.4;">
+              <svg class="cross" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              Resume Analyzer
+            </div>
+            <div class="pricing-feature" style="opacity:0.4;">
+              <svg class="cross" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              Voice Interview Support
+            </div>
+          </div>
+          <button class="btn btn-secondary btn-lg" style="width:100%;">Get Started Free</button>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="pricing-card popular reveal reveal-delay-2" id="plan-pro">
+          <div class="pricing-popular-badge">Most Popular</div>
+          <div class="pricing-plan-name">Pro</div>
+          <div class="pricing-plan-desc">For serious candidates aiming for top companies.</div>
+          <div class="pricing-price">
+            <span class="currency">₹</span><span class="amount pricing-amount" data-monthly="999" data-annual="799">999</span><span class="period">/month</span>
+          </div>
+          <div class="pricing-features">
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Unlimited Mock Interviews
+            </div>
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Full Question Bank Access
+            </div>
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Advanced Analytics Dashboard
+            </div>
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Resume Analyzer (3 scans/mo)
+            </div>
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Voice &amp; Text Interview Support
+            </div>
+          </div>
+          <button class="btn btn-primary btn-lg" style="width:100%;">Start Pro Trial</button>
+        </div>
+
+        <!-- Enterprise Plan -->
+        <div class="pricing-card reveal reveal-delay-3" id="plan-enterprise">
+          <div class="pricing-plan-name">Enterprise</div>
+          <div class="pricing-plan-desc">For teams and placement cells at scale.</div>
+          <div class="pricing-price">
+            <span class="currency">₹</span><span class="amount pricing-amount" data-monthly="4999" data-annual="3999">4,999</span><span class="period">/month</span>
+          </div>
+          <div class="pricing-features">
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Everything in Pro
+            </div>
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Team Management Dashboard
+            </div>
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Custom Interview Tracks
+            </div>
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Unlimited Resume Scans
+            </div>
+            <div class="pricing-feature">
+              <svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Priority Support &amp; Onboarding
+            </div>
+          </div>
+          <button class="btn btn-secondary btn-lg" style="width:100%;">Contact Sales</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       10. FAQ SECTION
+       ═══════════════════════════════════ -->
+  <section class="faq section-padding" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">❓ FAQ</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Got questions? We've got answers. Find everything you need to know about our platform below.</p>
+      </div>
+
+      <div class="faq-list reveal" id="faqList">
+        <div class="faq-item" id="faq-1">
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            What types of interviews can I practice on this platform?
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Our platform covers a wide range of interview types including technical interviews (coding, system design, algorithms), behavioral interviews (HR, situational), domain-specific interviews (AI/ML, data science, cloud computing), and mock interviews with AI-powered real-time feedback. You can practice for roles across software development, full stack, MERN stack, UI/UX design, cyber security, and more.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-2">
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            How does the AI Mock Interview work?
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Our AI interviewer generates contextual questions based on your chosen role and difficulty level. You can respond via text or voice. The AI evaluates your answers in real-time, providing scores on technical accuracy, communication clarity, and completeness. After each session, you receive a detailed performance report with areas of improvement.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-3">
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            Is the Resume Analyzer accurate?
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Yes! Our Resume Analyzer uses industry-standard ATS algorithms to evaluate your resume. It checks for keyword relevance, formatting, section structure, and content quality. The scoring system is calibrated against real ATS tools used by Fortune 500 companies, giving you a reliable compatibility score and actionable improvement suggestions.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-4">
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            Can I switch between plans or cancel anytime?
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Absolutely! You can upgrade, downgrade, or cancel your subscription at any time. If you cancel, you'll continue to have access until the end of your billing cycle. There are no hidden fees or cancellation charges. We also offer a 7-day money-back guarantee on all paid plans.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-5">
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            Do you offer group or institutional pricing?
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Yes! Our Enterprise plan is designed for teams, colleges, and placement cells. We offer custom pricing based on team size, with features like team management dashboards, custom interview tracks, bulk analytics, and dedicated support. Contact our sales team for a tailored quote.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-6">
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            Is my data secure on your platform?
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              Your data security is our top priority. We use AES-256 encryption for data at rest and TLS 1.3 for data in transit. All resume uploads are processed securely and never shared with third parties. We are compliant with GDPR and data protection regulations. You can delete your data at any time from your account settings.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       11. FOOTER
+       ═══════════════════════════════════ -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo" style="color:white;">
+            <div class="nav-logo-icon">C</div>
+            <span style="-webkit-text-fill-color:white;background:none;">my chiti interview</span>
+          </a>
+          <p>AI-powered interview preparation platform helping thousands of candidates land their dream jobs at top companies worldwide.</p>
+          <div class="footer-social">
+            <a href="#" class="footer-social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="footer-social-link" aria-label="GitHub">⌘</a>
+            <a href="#" class="footer-social-link" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#mock-interview">Mock Interviews</a></li>
+            <li><a href="#question-bank">Question Bank</a></li>
+            <li><a href="#resume-analyzer">Resume Analyzer</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Press Kit</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Feedback</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 My Chiti Interview. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <!-- ═══════════════════════════════════
+       AUTH MODAL (LOG IN / SIGN UP)
+       ═══════════════════════════════════ -->
+  <div class="auth-modal-overlay" id="authModal">
+    <div class="auth-modal-card">
+      <button class="auth-modal-close" id="authModalClose" aria-label="Close modal">&times;</button>
+      
+      <div class="auth-modal-tabs">
+        <button class="auth-tab-btn active" id="tabLoginBtn">Log In</button>
+        <button class="auth-tab-btn" id="tabSignupBtn">Sign Up</button>
+      </div>
+
+      <!-- Login Form -->
+      <form class="auth-form active" id="loginForm">
+        <h3 class="auth-form-title">Welcome Back</h3>
+        <p class="auth-form-subtitle">Log in to resume your interview prep</p>
+        
+        <div class="form-group">
+          <label for="loginEmail">Email Address</label>
+          <input type="email" id="loginEmail" placeholder="name@example.com" required autocomplete="email" />
+        </div>
+        
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="••••••••" required autocomplete="current-password" />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg auth-submit-btn">Log In</button>
+      </form>
+
+      <!-- Signup Form -->
+      <form class="auth-form" id="signupForm">
+        <h3 class="auth-form-title">Get Started</h3>
+        <p class="auth-form-subtitle">Create an account to start mock preparation</p>
+
+        <div class="form-group">
+          <label for="signupName">Full Name</label>
+          <input type="text" id="signupName" placeholder="John Doe" required autocomplete="name" />
+        </div>
+        
+        <div class="form-group">
+          <label for="signupEmail">Email Address</label>
+          <input type="email" id="signupEmail" placeholder="name@example.com" required autocomplete="email" />
+        </div>
+        
+        <div class="form-group">
+          <label for="signupPassword">Password</label>
+          <input type="password" id="signupPassword" placeholder="••••••••" required autocomplete="new-password" />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg auth-submit-btn">Create Account</button>
+      </form>
+
+      <div class="auth-divider">
+        <span>or</span>
+      </div>
+
+      <!-- Social Login Buttons -->
+      <div class="auth-social-actions">
+        <button class="btn btn-secondary auth-social-btn" id="googleAuthBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="margin-right:8px;">
+            <path fill="#EA4335" d="M12 5.04c1.67 0 3.2.58 4.38 1.71l3.27-3.27C17.68 1.54 15.02 1 12 1 7.35 1 3.37 3.67 1.39 7.56l3.85 2.99C6.16 7.42 8.87 5.04 12 5.04z"/>
+            <path fill="#4285F4" d="M23.49 12.27c0-.81-.07-1.59-.2-2.34H12v4.47h6.46c-.28 1.47-1.11 2.72-2.36 3.56l3.66 2.84c2.14-1.98 3.39-4.89 3.39-8.53z"/>
+            <path fill="#FBBC05" d="M5.24 14.88c-.24-.72-.38-1.5-.38-2.31s.14-1.59.38-2.31L1.39 7.27C.5 9.07 0 11.07 0 13.18c0 2.11.5 4.11 1.39 5.91l3.85-2.99z"/>
+            <path fill="#34A853" d="M12 23c3.24 0 5.97-1.07 7.96-2.91l-3.66-2.84c-1.01.68-2.31 1.09-4.3 1.09-3.13 0-5.84-2.38-6.76-5.51L1.39 15.6C3.37 19.5 7.35 22.18 12 23z"/>
+          </svg>
+          Continue with Google
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase Web SDK (Compat version for standard script integration) -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+</html>
